@@ -30,6 +30,8 @@ model = model.to(device)
 # set optimizer and loss function
 optimizer = torch.optim.SGD(model.parameters(), lr=learning_rate, momentum=0.9)
 criterion = nn.CrossEntropyLoss()
+#criterion = nn.CrossEntropyLoss(label_smoothing=0.1)
+#criterion = nn.MultiMarginLoss()
 
 # train
 train_loss_list = list()

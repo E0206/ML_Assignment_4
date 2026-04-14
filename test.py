@@ -13,7 +13,8 @@ weight_path = os.path.join(base_path, "weights", "weight.pth")
 
 # load model and use weights we saved before
 model = ExampleCNN()
-model.load_state_dict(torch.load(weight_path, weights_only=True))
+#model.load_state_dict(torch.load(weight_path, weights_only=True))
+model.load_state_dict(torch.load(weight_path))
 model = model.to(device)
 
 # make dataloader for test data
